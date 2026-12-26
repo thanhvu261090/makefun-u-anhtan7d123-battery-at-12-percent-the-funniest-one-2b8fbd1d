@@ -21,6 +21,13 @@ cat /tmp/battery12-test/entry.txt
 No dependencies beyond the Python standard library. The output is
 deterministic: every run writes and prints the same single line.
 
+## Why this line
+
+Every battery excuse blames the phone. This one blames the owner: the
+12% was never the battery's last charge, it was the owner's last scrap
+of patience, and doomscrolling in bed spent it. The reversal lands in
+one breath, which is all a one-line gate allows.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).

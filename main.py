@@ -3,6 +3,10 @@
 Deterministic and stdlib-only: the entry is a fixed single line of at most
 140 characters, written as UTF-8 to MAKEFUN_OUTPUT_DIR (default /output)
 and also printed to stdout.
+
+Finisher note: the joke flips the percentage -- 12% is not the battery
+giving up, it is the owner's patience running out, and the scrolling in
+bed is what spent the last of it.  One line, one hit, nothing wasted.
 """
 
 import os
